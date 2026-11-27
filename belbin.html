@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>Тест Белбина — Командные роли</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container container--wide">
+        <a href="index.html" class="back-link">← На главную</a>
+
+        <h1>🎭 Тест командных ролей Белбина</h1>
+        <p class="hint" style="text-align:center; margin-bottom:24px;">
+            В каждом блоке распределите <strong>10 баллов</strong> между утверждениями,
+            которые лучше всего описывают ваше поведение в команде.
+            Сумма баллов в каждом блоке должна быть равна 10, общая сумма — 70.
+        </p>
+
+        <form id="belbin-form"></form>
+
+        <button class="btn btn-primary btn-block" id="calc-btn" type="button">Показать результаты</button>
+        <p class="error-msg" id="error-msg"></p>
+
+        <div class="results" id="results">
+            <div class="section-card">
+                <h2 style="font-size:18px; margin-bottom:16px;">Ваш профиль командных ролей</h2>
+                <div id="role-bars"></div>
+                <div class="interpretation" id="interpretation"></div>
+            </div>
+            <p class="disclaimer">
+                Наивысшие баллы указывают на предпочитаемые роли. Роли с низкими баллами —
+                «слепые зоны», которые стоит учитывать при формировании команды.
+                Тест является самооценочным и не заменяет полную версию методики.
+            </p>
+        </div>
+    </div>
+    <script src="belbin.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
